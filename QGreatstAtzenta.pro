@@ -1,7 +1,7 @@
 #  Project file for QGreatstAtzenta.
 #
 #  Copyright (C) 2011-2024 Stavros Filippidis
-#  Contact: stavros@filippidis.name
+#  Contact: sfilippidis@gmail.com
 #
 #  This file is part of QGreatstAtzenta.
 #
