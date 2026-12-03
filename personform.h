@@ -1,6 +1,6 @@
 // Header file for the form for contact's data.
 
-// Copyright (C) 2011-2024 Stavros Filippidis
+// Copyright (C) 2011-2026 Stavros Filippidis
 // Contact: sfilippidis@gmail.com
 
 // This file is part of QGreatstAtzenta.
