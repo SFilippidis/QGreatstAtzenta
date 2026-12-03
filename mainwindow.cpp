@@ -1,6 +1,6 @@
 // Source code for the main window of the application.
 
-// Copyright (C) 2011-2024 Stavros Filippidis
+// Copyright (C) 2011-2026 Stavros Filippidis
 // Contact: sfilippidis@gmail.com
 
 // This file is part of QGreatstAtzenta.
@@ -116,7 +116,7 @@ void MainWindow::infoWindow(QString infoText, QString title, QMessageBox::Icon i
 
 void MainWindow::about()
 {
-    QString licenceAndInfoText = QString::fromWCharArray(L"QGreatstAtzenta. Version 1.3.5.1. A program for organizing your contacts.<BR><BR>Copyright (C) 2011-2024 Stavros Filippidis<BR>author's email: <A HREF='mailto:sfilippidis@gmail.com'>sfilippidis@gmail.com</A><BR>author's website: <A HREF='https://blogs.sch.gr/sfil/info/'>https://blogs.sch.gr/sfil/info/</A><BR>GitHub repo: <A HREF='https://github.com/SFilippidis/QGreatstAtzenta'>https://github.com/SFilippidis/QGreatstAtzenta</A><BR><BR>QGreatstAtzenta is free software: you can redistribute it and/or modify<BR>it under the terms of the GNU General Public License as published by<BR>the Free Software Foundation, either version 3 of the License, or<BR>(at your option) any later version.<BR><BR>QGreatstAtzenta is distributed in the hope that it will be useful,<BR>but WITHOUT ANY WARRANTY; without even the implied warranty of<BR>MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the<BR>GNU General Public License for more details.<BR><BR>You should have received a copy of the GNU General Public License<BR>along with QGreatstAtzenta.  If not, see <A HREF='http://www.gnu.org/licenses/'>http://www.gnu.org/licenses/</A>.<BR>");
+    QString licenceAndInfoText = QString::fromWCharArray(L"QGreatstAtzenta. Version 1.3.5.1. A program for organizing your contacts.<BR><BR>Copyright (C) 2011-2026 Stavros Filippidis<BR>author's email: <A HREF='mailto:sfilippidis@gmail.com'>sfilippidis@gmail.com</A><BR>author's website: <A HREF='https://blogs.sch.gr/sfil/info/'>https://blogs.sch.gr/sfil/info/</A><BR>GitHub repo: <A HREF='https://github.com/SFilippidis/QGreatstAtzenta'>https://github.com/SFilippidis/QGreatstAtzenta</A><BR><BR>QGreatstAtzenta is free software: you can redistribute it and/or modify<BR>it under the terms of the GNU General Public License as published by<BR>the Free Software Foundation, either version 3 of the License, or<BR>(at your option) any later version.<BR><BR>QGreatstAtzenta is distributed in the hope that it will be useful,<BR>but WITHOUT ANY WARRANTY; without even the implied warranty of<BR>MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the<BR>GNU General Public License for more details.<BR><BR>You should have received a copy of the GNU General Public License<BR>along with QGreatstAtzenta.  If not, see <A HREF='http://www.gnu.org/licenses/'>http://www.gnu.org/licenses/</A>.<BR>");
     QString licenceTitle = QString::fromWCharArray(L"About QGreatstAtzenta");
     infoWindow(licenceAndInfoText, licenceTitle, QMessageBox::NoIcon);
 } // end MainWindow::about
